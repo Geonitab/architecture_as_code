@@ -24,6 +24,8 @@ The following table lists common conversions that must be applied during reviews
 | containerization | containerisation |
 | modernization, standardization | modernisation, standardisation |
 
+
+> **Register:** Write "while" rather than "whilst" in prose, and "Architecture as Code" (capitalised) in prose, captions and alt text.
 > **Note:** When a spelling appears inside code samples, configuration files, or API responses, keep the source spelling. Update accompanying prose and comments to British English instead.
 
 ## Grammar and Punctuation

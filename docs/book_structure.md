@@ -13,7 +13,7 @@ Core technical building blocks for Architecture as Code implementations
 ### Part 3: Security & Governance (Chapters 9-12, including 9B, 9C and 15A)
 Security, policy automation, governance, compliance, and continuous assurance as code
 
-### Part 4: Delivery & Operations (Chapters 13-16, including 15B)
+### Part 4: Delivery & Operations (Chapters 13-16)
 Testing, delivery practices, cost optimisation, and migration strategies
 
 ### Part 5: Organisation & Leadership (Chapters 17-21, including 23)
@@ -69,7 +69,7 @@ Reference material, author information, technical enablers, and the Architecture
 | 12 | `12_compliance.md` | Compliance and Regulatory Adherence | Regulatory compliance considerations for international organisations |
 | 15A | `15a_evidence_as_code.md` | Evidence as Code and Continuous Assurance | Automated evidence pipelines that connect policy automation to operational reporting |
 
-### Part 4: Delivery & Operations (Chapters 13-16, including 15B)
+### Part 4: Delivery & Operations (Chapters 13-16)
 
 **Focus:** Testing strategies, delivery patterns, financial optimisation, and migration approaches
 
@@ -77,7 +77,7 @@ Reference material, author information, technical enablers, and the Architecture
 |---------|------|-------|-------------|
 | 13 | `13_testing_strategies.md` | Testing Strategies for Infrastructure as Code | Testing of IaC and architecture code |
 | 14 | `14_practical_implementation.md` | Architecture as Code in Practice | Practical implementation examples |
-| 15B | `15_cost_optimization.md` | Cost Optimisation and Resource Management | Economic optimisation of resources |
+| 15 | `15_cost_optimization.md` | Cost Optimisation and Resource Management | Economic optimisation of resources |
 | 16 | `16_migration.md` | Migration from Traditional Infrastructure | Migration strategies and best practices |
 
 ### Part 5: Organisation & Leadership (Chapters 17-21, including 23)

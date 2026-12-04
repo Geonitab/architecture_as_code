@@ -14,7 +14,7 @@ This catalogue is generated from the structured ADR metadata committed to the re
 
 ### ADR-0003 – Selection of Terraform for Architecture as Code
 
-Terraform standardises multi-cloud infrastructure for the Architecture as Code platform whilst enabling British English compliant policy automation.
+Terraform standardises multi-cloud infrastructure for the Architecture as Code platform while enabling British English compliant policy automation.
 
 **Status:** Accepted — initial decision recorded on 2023-01-12.
 **Review cadence:** Last reviewed on 2024-11-15; next review due 2025-05-15.
