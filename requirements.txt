@@ -1,2 +1,2 @@
 # The publishing engine (scripts, tests, build, templates). Pin the version this book is built with.
-geon-book-engine @ git+https://github.com/Geonitab/book-engine@9dc382c5e683d12e9c2fc9e71ab2639a88e7358b
+geon-book-engine @ git+https://github.com/Geonitab/book-engine@d1ef02e3bb8e61b77dc855f02dbcf65a9e3e5203

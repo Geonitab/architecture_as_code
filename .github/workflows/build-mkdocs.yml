@@ -1,23 +1,29 @@
-# Inlined from Geonitab/book-engine/.github/workflows/build-site.yml@d9576bb: this repository is public and cannot call the organisation's internal reusable workflows.
+# Inlined from Geonitab/book-engine/.github/workflows/build-site.yml@d1ef02e3bb8e61b77dc855f02dbcf65a9e3e5203: this repository is public and cannot call the organisation's internal reusable workflows.
 name: Build MkDocs Site
 
 on:
   push:
-    paths: ['docs/**', 'mkdocs.yml']
+    paths: ['docs/**', 'mkdocs.yml', '.github/workflows/build-mkdocs.yml']
   pull_request:
-    paths: ['docs/**', 'mkdocs.yml']
+    paths: ['docs/**', 'mkdocs.yml', '.github/workflows/build-mkdocs.yml']
+  # After every release the site is rebuilt, so that the downloads on it are the current edition
+  workflow_run:
+    workflows: ['Unified Build & Release']
+    types: [completed]
+    branches: [main]
   workflow_dispatch: {}
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: mkdocs-${{ github.ref }}
   cancel-in-progress: true
 
-
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     name: Build documentation site
     runs-on: ubuntu-latest
     env:
@@ -40,8 +46,30 @@ jobs:
           pip install -r requirements.txt
           pip install mkdocs pymdown-extensions mkdocs-bootswatch mkdocs-redirects
 
+      # The downloads of the site: the PDF and the EPUB of the latest release (see site_downloads.py). The engine is checked out
+      # only for that script, into the working tree, and removed again before the deploy step, which commits everything in it.
+      - name: Check out the engine (download script)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: Geonitab/book-engine
+          ref: d1ef02e3bb8e61b77dc855f02dbcf65a9e3e5203
+          token: ${{ secrets.GEONITAB_READ_TOKEN || github.token }}
+          path: .engine
+
+      - name: Fetch the downloads of the latest release and add them to the navigation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python .engine/src/bookengine/scripts/site_downloads.py prepare --work "$RUNNER_TEMP/site-downloads"
+
       - name: Build MkDocs site
         run: bookengine site build 
+
+      - name: Publish the downloads with the site
+        run: |
+          python .engine/src/bookengine/scripts/site_downloads.py publish --work "$RUNNER_TEMP/site-downloads"
+          # leave the working tree as it was: the build copy of mkdocs.yml has an added entry, and the deploy step commits everything
+          git checkout -- mkdocs.yml
+          rm -rf .engine
 
       - name: Prepare static site artifacts
         run: |
@@ -70,3 +98,16 @@ jobs:
           fi
           git commit -m "Deploy MkDocs site"
           git push origin gh-pages --force
+
+      # A push made with GITHUB_TOKEN does not start a GitHub Pages build on its own, so ask for one. Pages itself (source gh-pages,
+      # the domain) is switched on once per repository with Geonitab/Repofactory's setup-pages workflow: the workflow token may
+      # not create a Pages site (HTTP 403), but it may request a build. Not fatal: a failure leaves a warning.
+      - name: Ask GitHub Pages to build the new gh-pages commit
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api -X POST "repos/$REPO/pages/builds" \
+            || echo "::warning::Could not request a Pages build for $REPO. Is Pages switched on with gh-pages as the source (Repofactory, setup-pages)?"
