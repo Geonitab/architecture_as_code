@@ -1409,7 +1409,7 @@ describe('TerraformConfigGenerator', () => {
     expect(resource.properties.tags.EncryptionEnabled).toBe('true');
   });
 
-  it('creates leaner development databases whilst retaining encryption', () => {
+  it('creates leaner development databases while retaining encryption', () => {
     const resource = generator.generateRDSConfig('development');
 
     expect(resource.properties.allocated_storage).toBe(20);

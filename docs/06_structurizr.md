@@ -16,7 +16,7 @@ In the Architecture as Code ecosystem, Structurizr serves as a practical impleme
 - Automate architecture documentation in CI/CD pipelines
 - Maintain consistency across different architectural views
 
-The FINOS Common Architecture Language Model (CALM), an open JSON-based specification with its own validation and visualisation tooling [Source [1]](33_references.md#source-1), offers a complementary example and is described in [Chapter 22: Documentation as Code vs Architecture as Code](22_documentation_vs_architecture.md). CALM demonstrates how DSL-driven approaches like Structurizr stay adaptable—teams can add validators, generators, or documentation exporters around the same architecture source of truth whilst tailoring outputs to their needs.
+The FINOS Common Architecture Language Model (CALM), an open JSON-based specification with its own validation and visualisation tooling [Source [1]](33_references.md#source-1), offers a complementary example and is described in [Chapter 22: Documentation as Code vs Architecture as Code](22_documentation_vs_architecture.md). CALM demonstrates how DSL-driven approaches like Structurizr stay adaptable—teams can add validators, generators, or documentation exporters around the same architecture source of truth while tailoring outputs to their needs.
 
 This chapter explores how to use Structurizr for creating, developing, and handling architecture models, integrating them into modern development workflows, and establishing architecture as a living, evolving artefact.
 
@@ -384,7 +384,7 @@ Sustaining expansive workspaces demands routine guardrails so that dozens of con
 4. **Document relationship expectations** – Maintain a `docs/STRUCTURIZR_GUIDELINES.md` (or similar) that states how to phrase relationship descriptions (“uses”, “publishes events to”, “reads from”). Link the document from pull request templates so contributors confirm adherence before review.
 5. **Leverage `local` for validation** – Encourage contributors to load the workspace with [`structurizr local`](https://docs.structurizr.com/local) during development, so that convention breaches become visible before they reach code review.
 
-These steps modularise the workspace whilst making naming policies transparent, preventing accidental duplication of actors or services when multiple programmes collaborate.
+These steps modularise the workspace while making naming policies transparent, preventing accidental duplication of actors or services when multiple programmes collaborate.
 
 ### Automated Layout Templates, Quality Gates, and Versioning
 
@@ -522,7 +522,7 @@ jobs:
         run: python3 scripts/check_structurizr_manifest.py
 ```
 
-The workflow mirrors the local helper by exporting Structurizr JSON and PlantUML files whilst skipping the manifest update to avoid masking drift. The final `check_structurizr_manifest.py` invocation compares the committed digest with the current DSL and fails the build when contributors forget to refresh the manifest. Reviewers still receive fresh diagrams via the uploaded artefact, satisfying the pipeline requirements without sacrificing fast feedback.
+The workflow mirrors the local helper by exporting Structurizr JSON and PlantUML files while skipping the manifest update to avoid masking drift. The final `check_structurizr_manifest.py` invocation compares the committed digest with the current DSL and fails the build when contributors forget to refresh the manifest. Reviewers still receive fresh diagrams via the uploaded artefact, satisfying the pipeline requirements without sacrificing fast feedback.
 
 ### GitHub Actions Example
 
@@ -577,7 +577,7 @@ jobs:
           git push
 ```
 
-> **Security and workflow warning:** The default `GITHUB_TOKEN` cannot push to protected branches without explicit write permissions granted in the workflow permissions block. Auto-committing directly to `main` also risks recursive workflow triggers when a personal access token or GitHub App token is used (events created with the default `GITHUB_TOKEN` do not start new workflow runs) — whilst `[skip ci]` in the commit message suppresses re-runs, the checks of a skipped workflow remain pending and block merging of any pull request that requires them, so it should be used with caution. The preferred, safer approach is to use the `actions/upload-artifact` pattern (shown later in this chapter), which publishes generated diagrams as workflow artefacts without modifying the repository during CI. Reserve auto-commit patterns for unprotected branches or use a dedicated bot token with appropriately scoped permissions.
+> **Security and workflow warning:** The default `GITHUB_TOKEN` cannot push to protected branches without explicit write permissions granted in the workflow permissions block. Auto-committing directly to `main` also risks recursive workflow triggers when a personal access token or GitHub App token is used (events created with the default `GITHUB_TOKEN` do not start new workflow runs) — while `[skip ci]` in the commit message suppresses re-runs, the checks of a skipped workflow remain pending and block merging of any pull request that requires them, so it should be used with caution. The preferred, safer approach is to use the `actions/upload-artifact` pattern (shown later in this chapter), which publishes generated diagrams as workflow artefacts without modifying the repository during CI. Reserve auto-commit patterns for unprotected branches or use a dedicated bot token with appropriately scoped permissions.
 
 ### GitLab CI Example
 
@@ -1283,7 +1283,7 @@ Structurizr is a mature implementation of Architecture as Code principles, enabl
 
 The C4 model provides the conceptual framework, while Structurizr DSL offers the practical tooling to implement it. By treating Architecture as Code, teams can apply the same rigorous practices—version control, code review, automated testing, CI/CD—to their architectural work as they do to application development.
 
-While there's a learning curve to master the DSL syntax and modeling concepts, the investment pays dividends through improved architecture consistency, team collaboration, and documentation quality. Combined with the practices covered in earlier chapters (ADRs, version control, automation), Structurizr enables a comprehensive Architecture as Code workflow.
+While there's a learning curve to master the DSL syntax and modelling concepts, the investment pays dividends through improved architecture consistency, team collaboration, and documentation quality. Combined with the practices covered in earlier chapters (ADRs, version control, automation), Structurizr enables a comprehensive Architecture as Code workflow.
 
 The next chapters explore how to extend these foundations into containerisation and orchestration, where architecture definitions can directly inform deployment and operational patterns.
 
