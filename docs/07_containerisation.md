@@ -18,7 +18,7 @@ Once images are produced they are stored in container registries, which act as c
 
 ## Kubernetes as an orchestration platform
 
-Kubernetes has become the canonical orchestration layer thanks to its declarative design and expansive ecosystem. YAML manifests capture the desired state for workloads, services, and platform components, meaning the entire runtime can be documented alongside the application source. The Kubernetes control plane continuously reconciles the actual state with those declarations, enforcing Architecture as Code in real time.
+Kubernetes has become the canonical orchestration layer thanks to its declarative design and expansive ecosystem. YAML manifests capture the desired state for workloads, services, and platform components, meaning the entire runtime can be documented alongside the application source. The Kubernetes control plane continuously reconciles the actual state with those declarations, enforcing Architecture as Code in real time ([Source [13]](33_references.md#source-13)). Containers and declarative APIs are also among the elements that the Cloud Native Computing Foundation counts as typical of cloud native architectures ([Source [6]](33_references.md#source-6)).
 
 Native Kubernetes objects—Deployments, StatefulSets, Services, ConfigMaps, Secrets, and many others—cover the full application lifecycle. Teams describe pod specifications, resource requests, network segmentation, and persistent storage needs directly in code. Version control and peer review help prevent configuration drift while providing a complete audit history for compliance purposes.
 
@@ -305,11 +305,10 @@ The next part of this book, Security, Governance and Assurance, explores how sec
 
 1. **Kubernetes Project (2024).** *Kubernetes Documentation: Concepts.* Kubernetes Project. [Source [13]](33_references.md#source-13)
 2. **Docker Inc.** *Building best practices.* Docker Docs. [https://docs.docker.com/build/building/best-practices/](https://docs.docker.com/build/building/best-practices/)
-3. **HashiCorp (2024).** *What is Terraform?* HashiCorp Developer Documentation. [Source [5]](33_references.md#source-5)
-4. **SlashData for the Cloud Native Computing Foundation (2025).** *State of Cloud Native Development Q3 2025.* CNCF, November 2025. [https://www.cncf.io/reports/state-of-cloud-native-development/](https://www.cncf.io/reports/state-of-cloud-native-development/) [Source [7]](33_references.md#source-7)
-5. **Cloud Native Computing Foundation (2024).** *Cloud Native Definition.* CNCF GitHub. [Source [6]](33_references.md#source-6)
-6. **Helm.** *Chart Template Guide.* Helm Documentation. [https://helm.sh/docs/chart_template_guide/](https://helm.sh/docs/chart_template_guide/)
-7. **Istio.** *Architecture.* Istio Documentation. [https://istio.io/latest/docs/ops/deployment/architecture/](https://istio.io/latest/docs/ops/deployment/architecture/)
-8. **AWS.** *Continuous integration and delivery (CI/CD) using CDK Pipelines.* AWS Cloud Development Kit (CDK) v2 Developer Guide. [https://docs.aws.amazon.com/cdk/v2/guide/cdk-pipeline.html](https://docs.aws.amazon.com/cdk/v2/guide/cdk-pipeline.html) [Source [9]](33_references.md#source-9)
-9. **Open Policy Agent.** *Gatekeeper Library: Privileged Container.* [https://open-policy-agent.github.io/gatekeeper-library/website/validation/privileged-containers/](https://open-policy-agent.github.io/gatekeeper-library/website/validation/privileged-containers/)
-10. **Kubernetes SIG Cluster Lifecycle.** *The Cluster API Book.* [https://cluster-api.sigs.k8s.io/](https://cluster-api.sigs.k8s.io/)
+3. **SlashData for the Cloud Native Computing Foundation (2025).** *State of Cloud Native Development Q3 2025.* CNCF, November 2025. [https://www.cncf.io/reports/state-of-cloud-native-development/](https://www.cncf.io/reports/state-of-cloud-native-development/) [Source [7]](33_references.md#source-7)
+4. **Cloud Native Computing Foundation (2024).** *Cloud Native Definition.* CNCF GitHub. [Source [6]](33_references.md#source-6)
+5. **Helm.** *Chart Template Guide.* Helm Documentation. [https://helm.sh/docs/chart_template_guide/](https://helm.sh/docs/chart_template_guide/)
+6. **Istio.** *Architecture.* Istio Documentation. [https://istio.io/latest/docs/ops/deployment/architecture/](https://istio.io/latest/docs/ops/deployment/architecture/)
+7. **AWS.** *Continuous integration and delivery (CI/CD) using CDK Pipelines.* AWS Cloud Development Kit (CDK) v2 Developer Guide. [https://docs.aws.amazon.com/cdk/v2/guide/cdk-pipeline.html](https://docs.aws.amazon.com/cdk/v2/guide/cdk-pipeline.html) [Source [9]](33_references.md#source-9)
+8. **Open Policy Agent.** *Gatekeeper Library: Privileged Container.* [https://open-policy-agent.github.io/gatekeeper-library/website/validation/privileged-containers/](https://open-policy-agent.github.io/gatekeeper-library/website/validation/privileged-containers/)
+9. **Kubernetes SIG Cluster Lifecycle.** *The Cluster API Book.* [https://cluster-api.sigs.k8s.io/](https://cluster-api.sigs.k8s.io/)

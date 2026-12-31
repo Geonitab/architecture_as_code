@@ -229,7 +229,7 @@ Evidence has a useful life that varies by regulatory context. Some frameworks re
 
 | Lifecycle Stage | Activity | Tooling |
 |-----------------|----------|---------|
-| Capture | Automated pipeline step produces artefact | OPA, Syft, Cosign, cloud CLI tools |
+| Capture | Automated pipeline step produces artefact | OPA ([Source [10]](33_references.md#source-10)), Syft, Cosign, cloud CLI tools |
 | Packaging | Evidence manifest links artefacts to control IDs and framework mappings | Python/jq scripts, custom GitHub Actions |
 | Storage | Artefacts stored in immutable object storage with versioning | AWS S3, Azure Blob, Google Cloud Storage |
 | Indexing | Manifest registered in evidence catalogue for audit queries | SQLite, PostgreSQL, or a dedicated GRC platform |
@@ -245,7 +245,7 @@ Evidence has a useful life that varies by regulatory context. Some frameworks re
 
 Evidence as Code transforms compliance from a periodic, manual exercise into a continuous, automated discipline. Machine-generated artefacts captured at each pipeline run provide auditors with verifiable proof that controls were active at specific points in time, eliminating the scramble to reconstruct evidence at audit season. SBOMs extend this visibility into the software supply chain, while cryptographic attestation—through SLSA provenance and Cosign signatures—ensures that evidence consumers can independently verify the integrity of what they receive.
 
-The evidence lifecycle framework connects capture, packaging, storage, and retrieval into a coherent system that serves multiple frameworks simultaneously. When combined with the **assure once, comply many** principle, a single investment in evidence infrastructure yields dividends across ISO 27001, SOC 2, NIST 800-53, GDPR, and any future obligation the organisation encounters. This is not merely an efficiency gain; it is a structural shift in how organisations relate to compliance—from reactive to proactive, from opaque to transparent, from manual to automated.
+The evidence lifecycle framework connects capture, packaging, storage, and retrieval into a coherent system that serves multiple frameworks simultaneously. When combined with the **assure once, comply many** principle, a single investment in evidence infrastructure yields dividends across ISO 27001, SOC 2, NIST 800-53, the GDPR ([Source [43]](33_references.md#source-43)), and any future obligation the organisation encounters. This is not merely an efficiency gain; it is a structural shift in how organisations relate to compliance—from reactive to proactive, from opaque to transparent, from manual to automated.
 
 ## Sources
 

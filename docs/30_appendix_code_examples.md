@@ -702,7 +702,7 @@ func cleanupEuropeanVPCTest(t *testing.T, suite *EuropeanVPCTestSuite) {
 
 ## Infrastructure as Code (Architecture as Code) – Terraform {#terraform-iac}
 
-Terraform underpins many Architecture as Code transformations by codifying consistent guardrails, data residency requirements, and provider-specific integrations across estates.
+The Terraform language is declarative: it describes an intended goal rather than the steps to reach it ([Source [140]](33_references.md#source-140)). It underpins many Architecture as Code transformations by codifying consistent guardrails, data residency requirements, and provider-specific integrations across estates.
 
 ### 21_CODE_1: Multi-cloud enterprise landing zone {#21_code_1}
 *Referenced from Chapter 21: [Digitalisation through Code-based Infrastructure](21_digitalisation.md)*
@@ -1858,7 +1858,7 @@ func TestPlatformStackGDPRCompliance(t *testing.T) {
 *Listing 13-J.*
 *Referenced from Chapter 13: [Testing Strategies](13_testing_strategies.md)*
 
-Open Policy Agent (OPA) test examples demonstrating validation of S3 bucket encryption, EC2 security group requirements and GDPR data classification compliance.
+Open Policy Agent (OPA) ([Source [10]](33_references.md#source-10)) test examples demonstrating validation of S3 bucket encryption, EC2 security group requirements and GDPR data classification compliance.
 
 ```rego
 # policies/infrastructure/security.rego
@@ -1951,7 +1951,7 @@ test_allows_encrypted_bucket if {
 *Listing 13-K.*
 *Referenced from Chapter 13: [Testing Strategies](13_testing_strategies.md)*
 
-Comprehensive Kubernetes infrastructure test suite demonstrating validation of resource quotas, Pod Security Admission levels, network policies and GDPR-compliant encrypted storage classes using ConfigMap-based test runners and Kubernetes Jobs.
+Comprehensive Kubernetes ([Source [13]](33_references.md#source-13)) infrastructure test suite demonstrating validation of resource quotas, Pod Security Admission levels, network policies and GDPR-compliant encrypted storage classes using ConfigMap-based test runners and Kubernetes Jobs.
 
 ```yaml
 # k8s/tests/infrastructure-validation.yaml
@@ -4803,7 +4803,7 @@ if __name__ == "__main__":
 
 ## Structurizr workspace examples {#structurizr-workspaces}
 
-The Structurizr DSL allows teams to create comprehensive, multi-view architecture descriptions in source control. This section collects reference workspaces that bring together people, systems, deployment topologies, and styling guidance in a single definition, demonstrating how to narrate complex platforms through Architecture as Code.
+The Structurizr DSL ([Source [38]](33_references.md#source-38)) allows teams to create comprehensive, multi-view architecture descriptions in source control. This section collects reference workspaces that bring together people, systems, deployment topologies, and styling guidance in a single definition, demonstrating how to narrate complex platforms through Architecture as Code.
 
 ### 06_CODE_5: Real-world Structurizr workspace for a complete e-commerce platform {#06_code_5}
 *Referenced from chapter 6: [Structurizr](06_structurizr.md)*

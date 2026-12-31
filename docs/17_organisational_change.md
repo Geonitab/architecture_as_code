@@ -97,7 +97,4 @@ By linking cultural commitments with transparent measurement and clear governanc
 
 ## Sources
 
-1. **Puppet (2023).** *2023 State of DevOps Report: Platform Engineering Edition.* Puppet by Perforce. Available at: [https://www.puppet.com/resources/state-of-devops-report](https://www.puppet.com/resources/state-of-devops-report). [Source [100]](33_references.md#source-100)
-2. **DORA (2024).** *Accelerate State of DevOps Report 2024.* Google Cloud / DORA. Available at: [https://dora.dev/research/2024/dora-report/](https://dora.dev/research/2024/dora-report/). [Source [49]](33_references.md#source-49)
-3. **Skelton, M. & Pais, M. (2019).** *Team Topologies: Organizing Business and Technology Teams for Fast Flow.* IT Revolution Press. ISBN 978-1-942788-81-2. Second edition: *Team Topologies, 2nd Edition: Organizing Business and Technology for Fast Flow of Value* (IT Revolution, 23 September 2025, ISBN 978-1-966280-00-2). [Source [30]](33_references.md#source-30)
-4. **Forsgren, N., Humble, J. & Kim, G. (2018).** *Accelerate: The Science of Lean Software and DevOps.* IT Revolution Press. ISBN 978-1-942788-33-1. [Source [31]](33_references.md#source-31)
+1. **DORA (2024).** *Accelerate State of DevOps Report 2024.* Google Cloud / DORA. Available at: [https://dora.dev/research/2024/dora-report/](https://dora.dev/research/2024/dora-report/). [Source [49]](33_references.md#source-49)

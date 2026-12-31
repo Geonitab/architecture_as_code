@@ -31,7 +31,7 @@ Figure 10.2 summarises the mindset required to run PaC successfully. Threat mode
 
 ## Open Policy Agent (OPA) and Rego: foundation for policy-driven security
 
-OPA has become one of the most widely adopted engines for policy automation thanks to its lightweight deployment model and expressive Rego language, a declarative language purpose-built for expressing rules over structured data. The engine evaluates decisions locally, so developers can run policies during unit tests while the same rules enforce guardrails inside Kubernetes, Terraform pipelines, or API gateways.
+OPA has become one of the most widely adopted engines for policy automation thanks to its lightweight deployment model and expressive Rego language, a declarative language purpose-built for expressing rules over structured data ([Source [10]](33_references.md#source-10)). The engine evaluates decisions locally, so developers can run policies during unit tests while the same rules enforce guardrails inside Kubernetes, Terraform pipelines, or API gateways.
 
 ### Architectural foundations for enterprise policy management
 
@@ -158,4 +158,3 @@ Successful PaC programmes blend technology with process change. A staged roadmap
 3. **NIST (2020).** *Security and Privacy Controls for Information Systems and Organizations.* NIST Special Publication 800-53, Revision 5, September 2020 (updated 10 December 2020). [Source [11]](33_references.md#source-11)
 4. **ISO/IEC (2022).** *ISO/IEC 27001:2022 Information Security Management Systems – Requirements.* International Organization for Standardization. [Source [14]](33_references.md#source-14)
 5. **European Parliament and Council (2016).** *Regulation (EU) 2016/679 (General Data Protection Regulation).* Official Journal of the European Union, L 119, 4 May 2016. [https://eur-lex.europa.eu/eli/reg/2016/679/oj](https://eur-lex.europa.eu/eli/reg/2016/679/oj) [Source [43]](33_references.md#source-43)
-6. **HashiCorp.** *Manage sensitive data in your configuration.* Terraform documentation. [https://developer.hashicorp.com/terraform/language/manage-sensitive-data](https://developer.hashicorp.com/terraform/language/manage-sensitive-data) [Source [20]](33_references.md#source-20)

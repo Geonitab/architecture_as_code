@@ -63,7 +63,8 @@ local obligations. Horizon Europe and Digital Europe provide EU funding for rese
 trusted data and infrastructure ecosystems, and the European Alliance for Industrial Data, Edge and Cloud aims to define roadmaps for
 interoperable computing technologies; together they create room for interoperable platforms, harmonised reference architectures, and sector-specific
 data spaces that can be codified as re-usable modules. Access to the AI regulatory sandboxes that Member States must establish under
-Article 57 of the AI Act, together with its conformity assessment regime [Source [125]](33_references.md#source-125), helps
+Article 57 of the AI Act, and have operational by 2 August 2027 since the amendment of July 2026 [Source [141]](33_references.md#source-141),
+together with its conformity assessment regime [Source [125]](33_references.md#source-125), helps
 organisations evidence compliance earlier in delivery cycles and accelerate acceptance by supervisory authorities.
 
 Sustainability remains a parallel obligation. [Future trends](25_future_trends.md) emphasise carbon-aware workloads,
@@ -135,8 +136,9 @@ The thesis of this book draws most directly on:
 2. **Forsgren, N., Humble, J. & Kim, G. (2018).** *Accelerate: The Science of Lean Software and DevOps.* IT Revolution Press. ISBN 978-1-942788-33-1. [Source [31]](33_references.md#source-31)
 3. **Bass, L., Clements, P. & Kazman, R. (2021).** *Software Architecture in Practice* (4th ed.). Addison-Wesley. ISBN 978-0-13-688609-9. [Source [32]](33_references.md#source-32)
 
-The regulation cited in this chapter:
+The regulations cited in this chapter:
 
 4. **European Parliament and Council (2024).** *Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act).* Official Journal of the European Union, L series, 12 July 2024. [https://eur-lex.europa.eu/eli/reg/2024/1689/oj](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) [Source [125]](33_references.md#source-125)
+5. **European Parliament and Council (2026).** *Regulation (EU) 2026/1744 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI).* Official Journal of the European Union, L series, 24 July 2026. [https://eur-lex.europa.eu/eli/reg/2026/1744/oj](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) (accessed 2026-12-31). [Source [141]](33_references.md#source-141)
 
 For a full bibliography, see [References and Sources](33_references.md).

@@ -32,7 +32,7 @@ Designing branching strategies for governance artefacts keeps each state explici
 | Review and approval | Pull requests with templates | Architecture leads, security officers, business sponsors | Policy-as-code validations, required reviewers, signed commits | Formal approval gates with risk assessments and policy mappings |
 | Validation and testing | CI pipeline execution | Automated systems, compliance leads | Policy-as-code validations, schema tests, guardrail verifications | Pre-merge quality assurance |
 | Documentation and traceability | ADR linking | Architecture teams, audit teams | Automated documentation generation, audit trail capture | Business rationale and audit trail beside code |
-| Production deployment | Protected main branch merge | Authorised maintainers | Branch protections, deployment gates | Fully vetted changes reaching production |
+| Production deployment | Protected main branch merge | Authorised maintainers | Branch protections ([Source [4]](33_references.md#source-4)), deployment gates | Fully vetted changes reaching production |
 
 ## Navigating Competency Gaps During Transition
 
@@ -50,7 +50,7 @@ Documentation-as-code portals and ChatOps integrations keep contributors in thei
 
 ## Policy as Code: OPA and Rego in Practice
 
-[Chapter 10: Policy and Security as Code in Detail](10_policy_and_security.md) introduced Open Policy Agent (OPA) and its Rego language as the engine for policy as code. The Thoughtworks Technology Radar has recommended *security policy as code*—security policies written as code, version-controlled, validated automatically, deployed and monitored, with OPA and Istio as examples—since Vol. 21 (Trial, November 2019), promoting it to Adopt in Vol. 23 (October 2020); the overview of Vol. 21 also singled out policy, compliance, and governance as code as a recurring theme [Source [2]](33_references.md#source-2). The following examples show how typical governance guardrails translate from prose requirements into executable assertions, using the same OPA 1.0 syntax [Source [44]](33_references.md#source-44).
+[Chapter 10: Policy and Security as Code in Detail](10_policy_and_security.md) introduced Open Policy Agent (OPA) and its Rego language as the engine for policy as code ([Source [10]](33_references.md#source-10)). The Thoughtworks Technology Radar has recommended *security policy as code*—security policies written as code, version-controlled, validated automatically, deployed and monitored, with OPA and Istio as examples—since Vol. 21 (Trial, November 2019), promoting it to Adopt in Vol. 23 (October 2020); the overview of Vol. 21 also singled out policy, compliance, and governance as code as a recurring theme [Source [2]](33_references.md#source-2). The following examples show how typical governance guardrails translate from prose requirements into executable assertions, using the same OPA 1.0 syntax [Source [44]](33_references.md#source-44).
 
 ### Enforcing encryption at rest
 
