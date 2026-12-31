@@ -104,9 +104,9 @@ Architecture as Code in practice requires disciplined planning, collaborative ex
 ## Sources
 
 1. **HashiCorp (2024).** *Write Terraform Tests.* HashiCorp Developer Documentation, [https://developer.hashicorp.com/terraform/language/tests](https://developer.hashicorp.com/terraform/language/tests). [Source [26]](33_references.md#source-26)
-2. **Amazon Web Services (2024).** *AWS Well-Architected Framework.* AWS whitepaper, 6 November 2024, [https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html). [Source [91]](33_references.md#source-91)
+2. **Amazon Web Services (2026).** *AWS Well-Architected Framework.* AWS documentation, last updated 16 November 2026, [https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html). [Source [91]](33_references.md#source-91)
 3. **GitHub Docs (2024).** *About protected branches.* GitHub Documentation. [Source [4]](33_references.md#source-4)
 4. **Amazon Web Services (2024).** *AWS Cloud Development Kit (CDK) Developer Guide.* Amazon Web Services. [Source [9]](33_references.md#source-9)
 5. **Pulumi.** *Testing.* Pulumi IaC documentation, [https://www.pulumi.com/docs/iac/concepts/testing/](https://www.pulumi.com/docs/iac/concepts/testing/) (accessed 2026-10-30). [Source [15]](33_references.md#source-15)
-6. **HashiCorp (2024).** *Securing Terraform State.* HashiCorp Developer Documentation. [Source [16]](33_references.md#source-16)
+6. **HashiCorp.** *Manage sensitive data in your configuration.* Terraform documentation. [Source [16]](33_references.md#source-16)
 7. **Gruntwork.** *Terratest.* Terratest documentation, [https://terratest.gruntwork.io/docs/](https://terratest.gruntwork.io/docs/) (accessed 2026-10-30). [Source [90]](33_references.md#source-90)

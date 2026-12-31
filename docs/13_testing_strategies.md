@@ -14,7 +14,7 @@ Modern codified infrastructure testing encompasses multiple dimensions: syntacti
 
 Organisations with strict compliance requirements must implement comprehensive testing that validates both technical functionality and regulatory conformance. This includes GDPR data protection controls, financial services regulations and government security standards such as the NIST SP 800-53 control catalogue ([Source [11]](33_references.md#source-11)) that must be verified automatically through policy-as-code frameworks.
 
-Test automation for codified infrastructure enables continuous integration and continuous deployment patterns that accelerate delivery while reducing the risk of production disruptions. These testing pipelines can run in parallel with application testing to ensure end-to-end quality assurance across the entire technology stack. The AWS Well-Architected Framework expresses the same expectation in its operational excellence principle of safely automating where possible: the entire workload and its operations are defined as code and updated through automation ([Source [91]](33_references.md#source-91)).
+Test automation for codified infrastructure enables continuous integration and continuous deployment patterns that accelerate delivery while reducing the risk of production disruptions. These testing pipelines can run in parallel with application testing to ensure end-to-end quality assurance across the entire technology stack. The AWS Well-Architected Framework expresses the same expectation in its operational excellence pillar, under the heading of operations as code: a workload and everything around it are defined as code and deployed through automation ([Source [91]](33_references.md#source-91)).
 
 ## Unit Testing for Codified Infrastructure
 
@@ -416,10 +416,10 @@ Figure 13.2 suggests the order of investment: start with security scanning and p
 ## Sources
 
 1. **Gruntwork.** *Terratest.* Terratest documentation, [https://terratest.gruntwork.io/docs/](https://terratest.gruntwork.io/docs/) (accessed 2026-10-30). [Source [90]](33_references.md#source-90)
-2. **Open Policy Agent (2024).** *Policy as Code Overview.* CNCF OPA Project, [https://www.openpolicyagent.org/docs](https://www.openpolicyagent.org/docs). [Source [10]](33_references.md#source-10)
+2. **Open Policy Agent.** *Open Policy Agent documentation.* Cloud Native Computing Foundation, [https://www.openpolicyagent.org/docs](https://www.openpolicyagent.org/docs). [Source [10]](33_references.md#source-10)
 3. **Open Policy Agent.** *OPA v1.0 upgrade guide.* OPA documentation, [https://www.openpolicyagent.org/docs/v0-upgrade](https://www.openpolicyagent.org/docs/v0-upgrade). [Source [44]](33_references.md#source-44)
-4. **NIST (2020).** *Security and Privacy Controls for Information Systems and Organisations.* NIST Special Publication 800-53, Revision 5. [Source [11]](33_references.md#source-11)
-5. **Amazon Web Services (2024).** *AWS Well-Architected Framework.* AWS whitepaper, 6 November 2024, [https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html). [Source [91]](33_references.md#source-91)
+4. **NIST (2020).** *Security and Privacy Controls for Information Systems and Organizations.* NIST Special Publication 800-53, Revision 5. [Source [11]](33_references.md#source-11)
+5. **Amazon Web Services (2026).** *AWS Well-Architected Framework.* AWS documentation, last updated 16 November 2026, [https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html). [Source [91]](33_references.md#source-91)
 6. **Kubernetes Project (2024).** *Kubernetes Documentation: Concepts.* Kubernetes Project. [Source [13]](33_references.md#source-13)
 7. **Pulumi.** *Testing.* Pulumi IaC documentation, [https://www.pulumi.com/docs/iac/concepts/testing/](https://www.pulumi.com/docs/iac/concepts/testing/) (accessed 2026-10-30). [Source [15]](33_references.md#source-15)
 8. **HashiCorp (2024).** *Write Terraform Tests.* HashiCorp Developer Documentation, [https://developer.hashicorp.com/terraform/language/tests](https://developer.hashicorp.com/terraform/language/tests). [Source [26]](33_references.md#source-26)
