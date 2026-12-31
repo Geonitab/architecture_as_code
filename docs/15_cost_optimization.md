@@ -147,7 +147,7 @@ In the author's experience, EU organisations that implement these strategies typ
 
 ## Sources
 
-1. **Amazon Web Services (2024).** *AWS Well-Architected Framework* (Cost Optimization pillar). AWS whitepaper, 6 November 2024, [https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html). [Source [91]](33_references.md#source-91)
+1. **Amazon Web Services (2026).** *AWS Well-Architected Framework* (Cost Optimization pillar). AWS documentation, last updated 16 November 2026, [https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html). [Source [91]](33_references.md#source-91)
 2. **FinOps Foundation.** *FinOps Framework.* The Linux Foundation, [https://www.finops.org/framework/](https://www.finops.org/framework/) (accessed 2026-10-30). [Source [93]](33_references.md#source-93)
 3. **OpenCost.** *OpenCost Documentation: Overview.* CNCF OpenCost project, [https://www.opencost.io/docs/](https://www.opencost.io/docs/) (accessed 2026-10-30). [Source [92]](33_references.md#source-92)
 4. **MarketsandMarkets (2022).** *Infrastructure as Code Market – Global Forecast to 2027.* Report TC 8140, August 2022 (press release 3 May 2023), [https://www.marketsandmarkets.com/Market-Reports/infrastructure-as-code-market-115458264.html](https://www.marketsandmarkets.com/Market-Reports/infrastructure-as-code-market-115458264.html). [Source [47]](33_references.md#source-47)

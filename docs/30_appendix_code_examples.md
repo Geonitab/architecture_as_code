@@ -5207,6 +5207,6 @@ workspace "E-Commerce Platform" "Complete architecture for online retail" {
 2. **HashiCorp.** *Backend Type: s3.* HashiCorp Developer Documentation. Available at: [https://developer.hashicorp.com/terraform/language/backend/s3](https://developer.hashicorp.com/terraform/language/backend/s3) [Source [17]](33_references.md#source-17)
 3. **Kubernetes Project (2024).** *Kubernetes Documentation: Concepts.* Kubernetes. [Source [13]](33_references.md#source-13)
 4. **Structurizr.** *Structurizr DSL language reference.* Structurizr documentation. Available at: [https://docs.structurizr.com/dsl/language](https://docs.structurizr.com/dsl/language) [Source [38]](33_references.md#source-38)
-5. **Open Policy Agent (2024).** *Policy as Code Overview.* CNCF OPA Project. [Source [10]](33_references.md#source-10)
+5. **Open Policy Agent.** *Open Policy Agent documentation.* Cloud Native Computing Foundation. [Source [10]](33_references.md#source-10)
 6. **Open Policy Agent.** *OPA v1.0 upgrade guide.* Available at: [https://www.openpolicyagent.org/docs/v0-upgrade](https://www.openpolicyagent.org/docs/v0-upgrade) [Source [44]](33_references.md#source-44)
 7. **DORA (2024).** *Accelerate State of DevOps Report 2024.* Google Cloud / DORA. Available at: [https://dora.dev/research/2024/dora-report/](https://dora.dev/research/2024/dora-report/) [Source [49]](33_references.md#source-49)

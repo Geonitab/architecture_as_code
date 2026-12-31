@@ -585,7 +585,7 @@ Successful implementation of CI/CD for Architecture as Code requires balancing a
 
 ## Sources
 
-1. **Jenkins (2024).** *Pipeline Overview.* Jenkins Documentation. [Source [22]](33_references.md#source-22)
+1. **Jenkins (2024).** *Pipeline.* Jenkins User Handbook. [Source [22]](33_references.md#source-22)
 2. **GitHub (2024).** *Understanding GitHub Actions.* GitHub Documentation. [Source [23]](33_references.md#source-23)
 3. **Microsoft (2024).** *What is Azure Pipelines?* Microsoft Learn. [Source [24]](33_references.md#source-24)
 4. **Microsoft Learn (2024).** *Define approvals and checks (Pipeline deployment approvals).* Azure Pipelines documentation. Available at: [https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals). [Source [12]](33_references.md#source-12)

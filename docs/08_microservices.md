@@ -84,7 +84,7 @@ Such pipelines capture the architectural intent, flag drift immediately, and kee
 
 ### Maintainability guardrails as code
 
-Policy-as-code engines such as [Open Policy Agent (OPA)](33_references.md#source-10), Conftest, or service mesh admission controllers translate governance rules into executable checks that run on every change. Teams should codify boundary rules—permitted dependency directions, latency budgets between domains, or constraints on data residency—alongside the service. Pipelines fail fast when a merge request proposes an illegal dependency, and the same rules can execute in staging clusters to block ad-hoc configuration drift. Thoughtworks' Technology Radar has recommended *security policy as code*—security policies expressed as code, kept under version control, validated, deployed and monitored automatically, with Open Policy Agent and Istio named as enabling tools—since Vol. 21 (Trial, November 2019), promoting it to Adopt in Vol. 23 (October 2020) ([Source [2]](33_references.md#source-2)). Automating these controls is the sustainable path to consistent service quality across federated teams.
+Policy-as-code engines such as [Open Policy Agent (OPA)](33_references.md#source-10), Conftest, or Kubernetes admission controllers translate governance rules into executable checks that run on every change. Teams should codify boundary rules—permitted dependency directions, latency budgets between domains, or constraints on data residency—alongside the service. Pipelines fail fast when a merge request proposes an illegal dependency, and the same rules can execute in staging clusters to block ad-hoc configuration drift. Thoughtworks' Technology Radar has recommended *security policy as code*—security policies expressed as code, kept under version control, validated, deployed and monitored automatically, with Open Policy Agent and Istio named as enabling tools—since Vol. 21 (Trial, November 2019), promoting it to Adopt in Vol. 23 (October 2020) ([Source [2]](33_references.md#source-2)). Automating these controls is the sustainable path to consistent service quality across federated teams.
 
 ### Cataloguing contracts and coupling telemetry
 
@@ -225,7 +225,7 @@ Microservices amplify organisational agility when paired with disciplined automa
 ## Sources
 
 1. **SlashData for the Cloud Native Computing Foundation (2025).** *State of Cloud Native Development Q3 2025.* CNCF, November 2025. [https://www.cncf.io/reports/state-of-cloud-native-development/](https://www.cncf.io/reports/state-of-cloud-native-development/) [Source [7]](33_references.md#source-7)
-2. **Open Policy Agent (2024).** *Policy as Code Overview.* CNCF OPA Project. [Source [10]](33_references.md#source-10)
+2. **Open Policy Agent.** *Open Policy Agent documentation.* Cloud Native Computing Foundation. [Source [10]](33_references.md#source-10)
 3. **Thoughtworks (2019–2020).** *Security policy as code.* Technology Radar, Techniques: Trial (Vol. 21, November 2019), Adopt (Vol. 23, October 2020). [https://www.thoughtworks.com/radar/techniques/security-policy-as-code](https://www.thoughtworks.com/radar/techniques/security-policy-as-code) [Source [2]](33_references.md#source-2)
 4. **AsyncAPI Initiative (2023).** *AsyncAPI Specification 3.0.0.* [https://www.asyncapi.com/docs/reference/specification/v3.0.0](https://www.asyncapi.com/docs/reference/specification/v3.0.0)
 
