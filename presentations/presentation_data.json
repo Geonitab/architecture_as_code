@@ -221,7 +221,7 @@
     "chapter": {
       "title": "Containerisation and Orchestration as Code {#containerisation}",
       "key_points": [
-        "The Cloud Native Computing Foundation's *State of Cloud Native Development 2024* report (Source [7]) confirms that distributed architectures are now...",
+        "The *State of Cloud Native Development Q3 2025* report, produced by SlashData for the Cloud Native Computing Foundation (Source [7]), confirms that distributed architectures are now...",
         "Containers package an application together with its libraries and runtime dependencies inside isolated units",
         "Kubernetes has become the canonical orchestration layer thanks to its declarative design and expansive ecosystem",
         "Service meshes such as Istio and Linkerd introduce a programmable data plane that handles inter-service communication, observability, and security concerns",
@@ -239,7 +239,7 @@
         "purpose": null,
         "explanation": "Diagram: Chapter 10 - Highlights a key architecture concept"
       },
-      "notes": "Containerisation and Orchestration as Code {#containerisation}\n\nHighlights:\n- The Cloud Native Computing Foundation's *State of Cloud Native Development 2024* report (Source [7]) confirms that distributed architectures are now...\n- Containers package an application together with its libraries and runtime dependencies inside isolated units\n- Kubernetes has become the canonical orchestration layer thanks to its declarative design and expansive ecosystem\n- Service meshes such as Istio and Linkerd introduce a programmable data plane that handles inter-service communication, observability, and security concerns\n- Kubernetes-native automation frameworks extend the platform to cover underlying infrastructure\n- Container platforms remain maintainable only if every manifest is validated before it reaches production\n- Reconciliation loops highlight when the declared state diverges from the cluster, but proactive drift detection is still essential for maintainability\n- Bringing these guard rails together requires disciplined integration with the wider CI/CD toolchain\n- Stateful workloads still rely on robust storage\n- Architecture as Code provides a common language for development, operations, and security teams\n\nDiagram type: unknown\nDiagram: Chapter 10 - Highlights a key architecture concept",
+      "notes": "Containerisation and Orchestration as Code {#containerisation}\n\nHighlights:\n- The *State of Cloud Native Development Q3 2025* report, produced by SlashData for the Cloud Native Computing Foundation (Source [7]), confirms that distributed architectures are now...\n- Containers package an application together with its libraries and runtime dependencies inside isolated units\n- Kubernetes has become the canonical orchestration layer thanks to its declarative design and expansive ecosystem\n- Service meshes such as Istio and Linkerd introduce a programmable data plane that handles inter-service communication, observability, and security concerns\n- Kubernetes-native automation frameworks extend the platform to cover underlying infrastructure\n- Container platforms remain maintainable only if every manifest is validated before it reaches production\n- Reconciliation loops highlight when the declared state diverges from the cluster, but proactive drift detection is still essential for maintainability\n- Bringing these guard rails together requires disciplined integration with the wider CI/CD toolchain\n- Stateful workloads still rely on robust storage\n- Architecture as Code provides a common language for development, operations, and security teams\n\nDiagram type: unknown\nDiagram: Chapter 10 - Highlights a key architecture concept",
       "label": "Chapter 7",
       "area": "Architecture Platform",
       "focus_keyword": "Architecture Platform",
@@ -259,7 +259,7 @@
         "Collect metrics, traces, and logs into a shared telemetry platform",
         "Many organisations evolve from monoliths or service-oriented architectures",
         "Microservices amplify organisational agility when paired with disciplined automation",
-        "- [Cloud Native Computing Foundation – *State of Cloud Native Development 2024*](33_references"
+        "- [Cloud Native Computing Foundation – *State of Cloud Native Development Q3 2025*](33_references"
       ],
       "diagram_path": "docs/images/diagram_08_chapter7.png",
       "diagram_metadata": {
@@ -268,7 +268,7 @@
         "purpose": null,
         "explanation": "Diagram: Chapter 7 - Highlights a key architecture concept"
       },
-      "notes": "Microservices Architecture as Code {#microservices}\n\nHighlights:\n- Microservices architectures decompose business capabilities into independent services that can be planned, deployed, and evolved without synchronising every change across...\n- Treat each microservice as a bounded context with a clearly defined purpose, data contract, and operational envelope\n- A reference repository might include:\n- Architecture as Code enables platform teams to encode networking standards once and distribute them to every service\n- Collect metrics, traces, and logs into a shared telemetry platform\n- Many organisations evolve from monoliths or service-oriented architectures\n- Microservices amplify organisational agility when paired with disciplined automation\n- - [Cloud Native Computing Foundation – *State of Cloud Native Development 2024*](33_references\n\nDiagram type: unknown\nDiagram: Chapter 7 - Highlights a key architecture concept",
+      "notes": "Microservices Architecture as Code {#microservices}\n\nHighlights:\n- Microservices architectures decompose business capabilities into independent services that can be planned, deployed, and evolved without synchronising every change across...\n- Treat each microservice as a bounded context with a clearly defined purpose, data contract, and operational envelope\n- A reference repository might include:\n- Architecture as Code enables platform teams to encode networking standards once and distribute them to every service\n- Collect metrics, traces, and logs into a shared telemetry platform\n- Many organisations evolve from monoliths or service-oriented architectures\n- Microservices amplify organisational agility when paired with disciplined automation\n- - [Cloud Native Computing Foundation – *State of Cloud Native Development Q3 2025*](33_references\n\nDiagram type: unknown\nDiagram: Chapter 7 - Highlights a key architecture concept",
       "label": "Chapter 8",
       "area": "Architecture Platform",
       "focus_keyword": "Architecture Platform",

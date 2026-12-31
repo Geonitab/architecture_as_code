@@ -16,7 +16,7 @@ By the end of this chapter, you will be able to:
 
 ## Organisational transformation for Architecture as Code
 
-Traditional organisational charts that separate development, testing, and operations create silos which hinder Architecture as Code practices. Cross-functional teams with shared responsibility for the entire service lifecycle achieve faster feedback, higher quality, and sustainable flow. Reorganising around product-aligned delivery teams also improves transparency because the system design mirrors the communication pathways predicted by Conway's Law.
+Traditional organisational charts that separate development, testing, and operations create silos which hinder Architecture as Code practices. Cross-functional teams with shared responsibility for the entire service lifecycle achieve faster feedback, higher quality, and sustainable flow. Reorganising around product-aligned delivery teams also improves transparency because the system design mirrors the communication pathways predicted by Conway's Law. Which structure suits an organisation depends, among other things, on the number of products it works on, its technical leadership, and whether development and operations can align their processes ([Source [102]](33_references.md#source-102)).
 
 Platform teams act as internal service providers [Source [30]](33_references.md#source-30). They own the common toolchains, guardrails, and reusable modules that allow application teams to move quickly without sacrificing governance. This balance of central expertise and decentralised autonomy is essential for scaling Architecture as Code in large enterprises.
 
@@ -274,8 +274,6 @@ Architecture as Code succeeds when teams evolve their operating model alongside 
 
 ## Sources
 
-1. **Kim, G., Humble, J., Debois, P. & Willis, J. (2016).** *The DevOps Handbook: How to Create World-Class Agility, Reliability, & Security in Technology Organizations.* IT Revolution Press. ISBN 978-1-942788-00-3. [Source [101]](33_references.md#source-101)
-2. **Skelton, M. & Pais, M. (2019).** *Team Topologies: Organizing Business and Technology Teams for Fast Flow.* IT Revolution Press. ISBN 978-1-942788-81-2. Second edition: *Team Topologies, 2nd Edition: Organizing Business and Technology for Fast Flow of Value* (IT Revolution, 23 September 2025, ISBN 978-1-966280-00-2). [Source [30]](33_references.md#source-30)
-3. **DORA (2024).** *Accelerate State of DevOps Report 2024.* Google Cloud / DORA. Available at: [https://dora.dev/research/2024/dora-report/](https://dora.dev/research/2024/dora-report/). [Source [49]](33_references.md#source-49)
-4. **Atlassian.** *The Importance of DevOps Team Structure.* Atlassian DevOps guides. Available at: [https://www.atlassian.com/devops/frameworks/team-structure](https://www.atlassian.com/devops/frameworks/team-structure) (accessed 2026-10-30). [Source [102]](33_references.md#source-102)
-5. **HashiCorp.** *Terraform recommended practices.* HashiCorp Developer. Available at: [https://developer.hashicorp.com/terraform/cloud-docs/recommended-practices](https://developer.hashicorp.com/terraform/cloud-docs/recommended-practices) (accessed 2026-10-30). [Source [103]](33_references.md#source-103)
+1. **Skelton, M. & Pais, M. (2019).** *Team Topologies: Organizing Business and Technology Teams for Fast Flow.* IT Revolution Press. ISBN 978-1-942788-81-2. Second edition: *Team Topologies, 2nd Edition: Organizing Business and Technology for Fast Flow of Value* (IT Revolution, 23 September 2025, ISBN 978-1-966280-00-2). [Source [30]](33_references.md#source-30)
+2. **DORA (2024).** *Accelerate State of DevOps Report 2024.* Google Cloud / DORA. Available at: [https://dora.dev/research/2024/dora-report/](https://dora.dev/research/2024/dora-report/). [Source [49]](33_references.md#source-49)
+3. **Atlassian.** *The Importance of DevOps Team Structure.* Atlassian DevOps guides. Available at: [https://www.atlassian.com/devops/frameworks/team-structure](https://www.atlassian.com/devops/frameworks/team-structure) (accessed 2026-10-30). [Source [102]](33_references.md#source-102)

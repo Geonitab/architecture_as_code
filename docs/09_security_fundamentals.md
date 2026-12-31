@@ -89,7 +89,7 @@ Traditional governance relies on manual processes, document-heavy policies, and 
 
 Policy as Code replaces manual translations with machine-readable definitions that can be evaluated automatically against infrastructure configurations. This eliminates the implementation gap between policy intent and technical reality while enabling real-time enforcement.
 
-Open Policy Agent (OPA) has emerged as a de facto standard for policy-as-code implementations. OPA's Rego language provides expressive syntax for complex policies that can be evaluated across diverse technology stacks. Rego policies integrate with CI/CD pipelines, admission controllers, API gateways, and runtime environments to ensure comprehensive coverage.
+Open Policy Agent (OPA) has emerged as a de facto standard for policy-as-code implementations ([Source [10]](33_references.md#source-10)). OPA's Rego language provides expressive syntax for complex policies that can be evaluated across diverse technology stacks. Rego policies integrate with CI/CD pipelines, admission controllers, API gateways, and runtime environments to ensure comprehensive coverage.
 
 HashiCorp Sentinel offers an alternative focused on Infrastructure as Code workflows. Sentinel policies can be enforced at Terraform plan time to prevent non-compliant deployments. AWS Config Rules and Azure Policy deliver cloud-native policy engines with tight integration into their respective platforms.
 
@@ -105,7 +105,7 @@ Policy testing becomes a core element of the development process once policies a
 
 ### Control objectives that prove compliance repeatedly
 
-Security teams often begin with high-level objectives—"enforce multi-factor authentication for privileged users" or "encrypt customer data at rest"—without a clear route to automated evidence. Architecture as Code breaks each objective into declarative assertions that can be executed inside pipelines and runtime monitors. Tests are written **once**, then reused wherever the same control objective appears, whether that is ISO 27001 Annex A, SOC 2 CC6, NIST 800-53 IA-2, or an internal policy. The [policy design example](10_policy_and_security.md#assure-once-comply-many-in-policy-design) shows how a single Rego module evaluates MFA consistently. Its outputs flow into [Evidence as Code](15a_evidence_as_code.md) to create machine-readable artefacts that auditors can consume without rebuilding bespoke test suites for every framework.
+Security teams often begin with high-level objectives—"enforce multi-factor authentication for privileged users" or "encrypt customer data at rest"—without a clear route to automated evidence. Architecture as Code breaks each objective into declarative assertions that can be executed inside pipelines and runtime monitors. Tests are written **once**, then reused wherever the same control objective appears, whether that is ISO 27001 Annex A ([Source [14]](33_references.md#source-14)), SOC 2 CC6, NIST 800-53 IA-2 ([Source [11]](33_references.md#source-11)), or an internal policy. The [policy design example](10_policy_and_security.md#assure-once-comply-many-in-policy-design) shows how a single Rego module evaluates MFA consistently. Its outputs flow into [Evidence as Code](15a_evidence_as_code.md) to create machine-readable artefacts that auditors can consume without rebuilding bespoke test suites for every framework.
 
 ## Secrets management and data protection
 

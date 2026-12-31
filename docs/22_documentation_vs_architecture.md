@@ -93,7 +93,7 @@ Example CALM definition, valid against the release 1.0 schema:
 
 #### Structurizr: C4 Model Implementation
 
-Structurizr provides a domain-specific language (DSL) for creating C4 models—Context, Container, Component, and Code diagrams—that describe system architecture at multiple levels of abstraction. Unlike static diagramming tools, Structurizr models are code-based definitions from which diagrams are generated automatically.
+Structurizr provides a domain-specific language (DSL) for creating C4 models—Context, Container, Component, and Code diagrams—that describe system architecture at multiple levels of abstraction ([Source [37]](33_references.md#source-37), [Source [38]](33_references.md#source-38)). Unlike static diagramming tools, Structurizr models are code-based definitions from which diagrams are generated automatically.
 
 Example Structurizr DSL:
 
@@ -235,7 +235,7 @@ Use Architecture as Code when the goal is to:
 - **Prevent architectural drift**: Automated validation of actual implementation against intended design
 - **Drive infrastructure automation**: Generate infrastructure definitions, deployment configurations, and compliance reports
 
-**Recommended tools**: CALM for standardised architectural models, Structurizr for C4 models, Terraform/CloudFormation modules for infrastructure patterns, Open Policy Agent for policy enforcement.
+**Recommended tools**: CALM for standardised architectural models, Structurizr for C4 models, Terraform/CloudFormation modules for infrastructure patterns, Open Policy Agent for policy enforcement ([Source [10]](33_references.md#source-10)).
 
 ### Integrating Both Disciplines
 
